@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt - Bleiker Quizzen</title>
+    <link rel="stylesheet" href="../css/html.css">
+    <script src="../js/index.js" defer></script>
+</head>
+<body>
+<nav class="navbar">
+    <div class="brand">
+        <img src="../GrogLogo/logo.png" alt="Logo" class="logo">
+    </div>
+    <div class="nav">
+        <a href="../index.html">Hjem</a>
+        <a href="logografik.html">Grafikk og logo</a>
+        <a href="quizz.html">Quiz</a>
+        <a href="video.html">Video</a>
+        <a href="SoMe.html">SoMe</a>
+        <a href="kontakt.html">Kontakt</a>
+        <button onclick="toggleDarkMode()">🌙</button>
+    </div>
+</nav>
+
+<section class="kontakt-ramme">
+    <h2>Kontakt oss</h2>
+    <form action="https://formsubmit.co/mbrauska@gmail.com" method="POST">
+        <input type="text" name="navn" placeholder="Navnet ditt" required>
+        <input type="email" name="epost" placeholder="E-postadresse" required>
+        <textarea name="melding" placeholder="Skriv meldingen din her..." rows="6" required></textarea>
+        <input type="text" name="_honey" style="display:none">
+        <input type="hidden" name="_next" value="https://din-nettside.no/takk.html">
+        <input type="hidden" name="_subject" value="Ny melding fra Bleiker Quizzen!">
+        <button type="submit">Send melding</button>
+    </form>
+</section>
+
+<footer class="footer">
+    <p>© 2026 Bleiker Quizzen</p>
+</footer>
+</body>
+</html>

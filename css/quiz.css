@@ -1,0 +1,222 @@
+/* ====================== */
+/*         BASE           */
+/* ====================== */
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    transition: background-color 0.3s, color 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ====================== */
+/*        NAVBAR          */
+/* ====================== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(90deg, #035b87, #2592d0);
+    padding: 12px 25px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    height: 80px;
+    width: auto;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+.nav button {
+    margin-left: 20px;
+    background: none;
+    border: none;
+    font-size: 1.8em;
+    cursor: pointer;
+    color: white;
+}
+
+/* ====================== */
+/*         QUIZ CONTAINER */
+/* ====================== */
+.wrapper {
+    flex: 1;
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+#quizcontainer {
+    background: white;
+    padding: 40px 35px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+/* Spørsmål */
+#question {
+    font-size: 1.75rem;
+    margin-bottom: 35px;
+    color: #035b87;
+    min-height: 90px;
+}
+
+/* Svaralternativer */
+.options {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin: 30px 0;
+}
+
+.option-btn {
+    width: 100%;
+    padding: 18px 20px;
+    font-size: 1.2rem;
+    text-align: left;
+    background-color: #f0f0f0;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.option-btn:hover {
+    background-color: #e0e0e0;
+    transform: translateX(12px);
+}
+
+/* Neste-knapp */
+.next-button {
+    margin-top: 25px;
+    padding: 15px 40px;
+    font-size: 1.15rem;
+    background-color: #035b87;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.next-button:hover {
+    background-color: #2592d0;
+}
+
+/* Feedback */
+.feedback {
+    margin-top: 25px;
+    font-size: 1.4rem;
+    font-weight: bold;
+    min-height: 50px;
+}
+
+/* ====================== */
+/*       DARK MODE        */
+/* ====================== */
+.dark {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+.dark #quizcontainer {
+    background: #1f1f1f;
+}
+
+.dark #question {
+    color: #2592d0;
+}
+
+.dark .option-btn {
+    background-color: #2a2a2a;
+    color: white;
+}
+
+.dark .option-btn:hover {
+    background-color: #3a3a3a;
+}
+
+.dark .footer {
+    background-color: #1a1a1a;
+}
+
+/* ====================== */
+/*        FOOTER          */
+/* ====================== */
+.footer {
+    background-color: #035b87;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: auto;
+}
+.kontakt-ramme {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 25px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.kontakt-ramme h2 {
+    color: #035b87;
+    margin-bottom: 20px;
+}
+
+.kontakt-ramme input,
+.kontakt-ramme textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+.kontakt-ramme button {
+    width: 100%;
+    padding: 12px;
+    background-color: #035b87;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.kontakt-ramme button:hover {
+    background-color: #2592d0;
+}
+@media (max-width: 768px) {
+    .reklame {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

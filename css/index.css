@@ -1,92 +1,164 @@
-body {
+/* ====================== */
+/*       BASE             */
+/* ====================== */
+* {
+    box-sizing: border-box;
     margin: 0;
-    font-family: Arial, sans-serif;
-    background-color: #f4f4f4;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
-/* NAVBAR */
+body {
+    background-color: #f4f4f4;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    transition: 0.3s;
+}
+
+main {
+    flex: 1; /* gjør at footer alltid ligger nederst */
+    padding: 20px;
+    text-align: center;
+}
+
+/* ====================== */
+/*       NAVBAR           */
+/* ====================== */
 .navbar {
     display: flex;
-    align-items: center;
     justify-content: space-between;
-    background: linear-gradient(90deg, #003366, #0055aa);
-    padding: 10px 20px;
-}
-
-/* LOGO */
-.logo-container {
-    display: flex;
     align-items: center;
+    background: linear-gradient(90deg, #035b87, #2592d0);
+    padding: 10px 20px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
 }
 
-.logo {
-    height: 120px;
+.navbar .logo {
+    height: 70px;
+    transition: transform 0.3s;
 }
 
-/* NAV LINKS */
-.nav-links a {
+.navbar .logo:hover {
+    transform: scale(1.05);
+}
+
+.nav a {
     color: white;
     text-decoration: none;
     margin-left: 15px;
-    padding: 8px 14px;
-    border-radius: 6px;
     font-weight: bold;
-    transition: all 0.3s ease;
+    transition: color 0.3s;
 }
 
-.nav-links a:hover {
-    background-color: #0055aa;
-    transform: translateY(-2px);
+.nav a:hover {
+    color: #ffd700;
 }
 
-.nav-links a:active {
-    transform: translateY(0);
+.nav button {
+    margin-left: 15px;
+    cursor: pointer;
+    padding: 5px 12px;
+    border-radius: 5px;
+    border: none;
+    background-color: #fff;
+    color: #035b87;
+    font-weight: bold;
+    transition: 0.3s;
 }
-/* DARK MODE */
-.dark {
+
+.nav button:hover {
+    background-color: #2592d0;
+    color: white;
+}
+
+/* ====================== */
+/*       FOOTER           */
+/* ====================== */
+footer {
+    background-color: #035b87;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* ====================== */
+/*       DARK MODE        */
+/* ====================== */
+body.dark {
     background-color: #121212;
     color: white;
 }
 
-/* Navbar i dark mode */
-.dark .navbar {
-    background: #1e1e1e;
+body.dark .navbar {
+    background: #1a1a1a;
 }
 
-/* Tekst i dark mode */
-.dark #title {
-    color: white;
+body.dark footer {
+    background-color: #1a1a1a;
 }
 
-.dark #welcome {
-    color: #cccccc;
+body.dark a {
+    color: #fff;
 }
 
-.dark #clock {
-    color: #cccccc;
-}
-/* INNHOLD */
-.texter {
-    text-align: center;
-    padding: 40px;
+body.dark .nav a:hover {
+    color: #ffd700;
 }
 
-/* TITEL */
-#title {
-    font-size: 2.5em;
-    color: #003366;
+/* ====================== */
+/*       HOVEDTEKST       */
+/* ====================== */
+h1 {
+    font-size: 2.5rem;
+    margin: 20px 0 10px;
 }
 
-/* WELCOME TEKST */
-#welcome {
-    font-size: 1.8em;
-    color: #0055aa;
-    margin-bottom: 20px;
+h2 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
 }
 
-/* CLOCK */
-#clock {
-    font-size: 1.2em;
-    color: #333;
-    margin-top: 30px;
+p {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+/* ====================== */
+/*       RESPONSIV        */
+/* ====================== */
+@media (max-width: 900px) {
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .nav {
+        margin-top: 10px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+}
+@media (max-width: 768px) {
+    .reklame {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }

@@ -1,0 +1,239 @@
+/* ====================== */
+/*       BASE             */
+/* ====================== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+     animation: fadeIn 0.8s ease-in;
+}
+
+/* ====================== */
+/*       NAVBAR           */
+/* ====================== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(90deg, #035b87, #2592d0);
+    padding: 10px 20px;
+}
+
+.logo {
+    height: 70px;
+    transition: 0.3s;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    font-weight: bold;
+}
+
+.nav a:hover {
+    color: #ffd700;
+}
+
+.nav button {
+    margin-left: 15px;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 5px;
+    background: white;
+    color: #035b87;
+    cursor: pointer;
+}
+
+.nav button:hover {
+    background: #2592d0;
+    color: white;
+}
+
+/* ====================== */
+/*       MAIN             */
+/* ====================== */
+main, section {
+    flex: 1;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+h1, h2, h3 {
+    color: #035b87;
+    margin-bottom: 20px;
+}
+
+/* ====================== */
+/*       REKLAME (VIKTIG) */
+/* ====================== */
+.reklame {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* ====================== */
+/*       BOKSER           */
+/* ====================== */
+.ramme, .video-boks {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    max-width: 500px;
+    width: 100%;
+    transition: 0.3s;
+}
+
+.ramme:hover, .video-boks:hover {
+    transform: translateY(-5px);
+}
+
+/* ====================== */
+/*       VIDEO FIX        */
+/* ====================== */
+.videoinnslag {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+video {
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+img {
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+/* ====================== */
+/*       PALETT           */
+/* ====================== */
+.palette {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.swatch {
+    text-align: center;
+}
+
+.color-box {
+    width: 80px;
+    height: 80px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+/* ====================== */
+/*       KONTAKT          */
+/* ====================== */
+.kontakt-ramme {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.kontakt-ramme input,
+.kontakt-ramme textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.kontakt-ramme button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #035b87;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.kontakt-ramme button:hover {
+    background: #2592d0;
+}
+
+/* ====================== */
+/*       FOOTER FIX       */
+/* ====================== */
+.footer {
+    background: #035b87;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: auto; /* 🔥 viktig for å ligge nederst */
+}
+
+/* ====================== */
+/*       DARK MODE        */
+/* ====================== */
+body.dark {
+    background: #121212;
+    color: white;
+}
+
+body.dark .navbar,
+body.dark .footer {
+    background: #1a1a1a;
+}
+
+body.dark .ramme,
+body.dark .video-boks,
+body.dark .kontakt-ramme {
+    background: #1f1f1f;
+}
+
+body.dark h1,
+body.dark h2,
+body.dark h3 {
+    color: #ffd700;
+}
+
+/* ====================== */
+/*       RESPONSIV        */
+/* ====================== */
+@media (max-width: 768px) {
+    .reklame {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
